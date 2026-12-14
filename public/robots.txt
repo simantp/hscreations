@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /livewire
+Disallow: /checkout
+Disallow: /cart
+
+# AI Crawlers for Local & Conversational Search
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://hscreations.com.au/sitemap.xml
